@@ -25,6 +25,8 @@
 
 ```bash
 uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
+or
+python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
 啟動後，API 將運行在 `http://127.0.0.1:8000`。
@@ -36,15 +38,32 @@ uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 
 ```bash
 streamlit run frontend/app.py
+or
+python -m streamlit run frontend/app.py
 ```
 
 啟動後，瀏覽器將自動開啟 Streamlit 介面（預設為 `http://localhost:8501`）。
 
+## 測試帳號與密碼
+
+為方便快速體驗完整功能，系統內建以下兩組測試帳密：
+
+1. **消費者端 (Consumer Portal)**
+   - 帳號：`user`
+   - 密碼：`user123`
+   - 功能：註冊產品保固、檢視專屬的「我的保固」清單與產品圖片。
+
+2. **管理員端 (Admin Dashboard)**
+   - 帳號：`admin`
+   - 密碼：`admin123` (預設值，可透過環境變數 `ADMIN_PASSWORD` 覆寫)
+   - 進入方式：從左側側邊欄選擇 `1_Admin`。
+   - 功能：檢視全站統計數據、所有消費者保固總覽、以及新增/編輯產品與圖片。
+
 ## 功能介紹
 
-- **產品管理 (Product Management)**：新增可供保固的產品型號與保固時長。
-- **保固註冊 (Warranty Registration)**：輸入產品序號、購買日期以及聯絡資訊，為產品註冊保固。
-- **保固查詢 (Warranty Lookup)**：輸入產品序號以查詢該產品的保固狀態（保固中或已過期）與詳細資訊。
+- **消費者服務 (Consumer Portal)**：專屬登入畫面，可註冊新保固並檢視自己的保固清單與產品圖片。
+- **後台管理 (Admin Dashboard)**：帳密雙重驗證保護，提供系統註冊統計數據與所有消費者保固總覽。
+- **產品管理 (Product Management)**：管理員可建立、編輯（包含產品圖片支援）、查詢與刪除產品型號及保固時長。
 
 ## 架構設計
 

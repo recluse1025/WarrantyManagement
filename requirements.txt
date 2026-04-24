@@ -3,3 +3,6 @@ streamlit
 sqlalchemy
 uvicorn
 pydantic
+
+python-multipart
+plotly

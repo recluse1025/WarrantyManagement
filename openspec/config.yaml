@@ -4,11 +4,11 @@ schema: spec-driven
 # This is shown to AI when creating artifacts.
 # Add your tech stack, conventions, style guides, domain knowledge, etc.
 # Example:
-#   context: |
-#     Tech stack: TypeScript, React, Node.js
-#     We use conventional commits
-#     Domain: e-commerce platform
-
+context: |
+  語言: 中文 (繁體)
+  所有產出物內容必須使用繁體中文撰寫。
+  除了技術專有名詞、組件名稱、變數 ID、路徑或 kebab-case 標識符（例如 `product-listing`）應保持原樣外，所有描述性文字與標題均需轉換為繁體中文。
+  Tech stack: FastAPI + Streamlit + SQLAlchemy
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
 # Example:
